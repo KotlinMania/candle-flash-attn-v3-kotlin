@@ -1,0 +1,22 @@
+{
+  "type": "port",
+  "name": "candle-flash-attn-v3-kotlin",
+  "source": {
+    "path": "tmp/candle-flash-attn-v3/src",
+    "lang": "rust"
+  },
+  "target": {
+    "path": "src/common/commonMain/kotlin/io/github/kotlinmania/candleflashattnv3",
+    "lang": "kotlin"
+  },
+  "checks": {
+    "deep": true,
+    "missing": true,
+    "todos": true,
+    "lint": true
+  },
+  "reexport_modules": [
+    "mod.rs",
+    "lib.rs"
+  ]
+}
